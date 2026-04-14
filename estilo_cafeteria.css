@@ -1,0 +1,97 @@
+body{ /* Esto le sirve para darle estilo al fondo de la página web y darle un tipo de letra*/
+    font-family: Arial, Helvetica, sans-serif; /*Esto le da un formato de tipo de letra*/
+    background-color: burlywood; /*Esto de la un color al fondo de la página principal*/
+}
+
+
+
+#contenedor { /*Esto le sirve para darle un borde al comentario o la tabla*/
+    border: 4px solid darkred; /*Esto le da un color al borde, que sea sólido y su grosor*/
+    margin: 30px; /*Esto separa los elementos con espaciados invisibles*/
+    padding: 25px; /*Esto crea un espacio interno de un texto y el borde*/
+    background-color: beige; /*Esto le da un color de fondo a la tabla*/
+}
+
+
+
+header {  /*Esto le sirve para darle un color y grosor al borde del título*/
+border: 3px solid goldenrod; /*Esto le da un color al borde, que sea sólido y su grosor*/
+background-color: rgb(73, 177, 73); /*Esto le da un color de fondo a la tabla*/
+padding: 20px; /*Esto crea un espacio interno de un texto y el borde*/
+margin-bottom: 20px; /*Esto separa los elementos con espaciados invisibles de la parte de abajo*/
+text-align: center; /*Esto alinea el texto al centro de un cuadro*/
+}
+
+
+
+nav{ /*Esto le sirve para darle un color y grosor al borde del subtema*/
+    border: 3px solid rgb(57, 185, 185); /*Esto le da un color al borde, que sea sólido y su grosor*/
+    background-color: rgb(177, 221, 241); /*Esto le da un color de fondo a la tabla*/
+    padding: 4px; /*Esto crea un espacio interno de un texto y el borde*/
+    margin-bottom: 20px; /*Esto separa los elementos con espaciados invisibles de la parte de abajo*/
+    display: flex; /*Esto facilita la alineacion del borde*/
+    justify-content: space-around; /*Esto justifica todo el contenido*/
+}
+
+
+
+nav a{ /*Esto le sirve para darle un color, grosor, interlineado, etc. a los apartados de la cafetería*/
+    text-decoration: none;/*Esto le pone o le quita la decoración del texto*/
+    color: rgb(210, 105, 30); /*Esto le da color al texto*/
+    font-weight: bold; /*Esto le da relleno al texto*/
+}
+
+
+
+.tarjetas {  /*Esto le sirve para darle un color y grosor al borde de la información*/
+    border: 3px solid rgb(95, 59, 34); /*Esto le da un color al borde, que sea sólido y su grosor*/
+    background-color: brown; /*Esto le da un color de fondo a la tabla*/
+    padding: 20px; /*Esto crea un espacio interno de un texto y el borde*/
+    margin-bottom: 20px; /*Esto separa los elementos con espaciados invisibles de la parte de abajo*/
+    display: flex; /*Esto facilita la alineacion del borde*/
+    justify-content: space-around; /*Esto justifica todo el contenido*/
+}
+
+
+
+.card { /*Esto le sirve para darle un color y grosor al borde de lo que ofrece la cafetería y tambien al texto que lo acompaña*/
+    border: 3px solid orchid; /*Esto le da un color al borde, que sea sólido y su grosor*/
+    background-color: aquamarine; /*Esto le da un color de fondo a la tabla*/
+    padding: 20px; /*Esto crea un espacio interno de un texto y el borde*/
+    margin: 20px;  /*Esto separa los elementos con espaciados invisibles*/
+    border-radius: 10px; /*Esto redondea las esquinas de un elemento*/
+    width: 30%; /*Esto define el ancho del área de un elemento*/
+}
+
+
+
+.Info{ /*Esto le sirve para darle un color y grosor al borde de la información sobre nosotros*/
+    border: 3px solid sandybrown; /*Esto le da un color al borde, que sea sólido y su grosor*/
+    background-color: lightseagreen; /*Esto le da un color de fondo a la tabla*/
+    padding: 20px; /*Esto crea un espacio interno de un texto y el borde*/
+    margin-bottom: 20px; /*Esto separa los elementos con espaciados invisibles de la parte de abajo*/
+}
+
+
+
+footer{ /*Esto le sirve para darle un color y grosor al borde de la información personal de la cafetería, como la dirección, el horario y que esta protegido por derechos de autor*/
+    border: 4px solid rgb(255, 140, 0); /*Esto le da un color al borde, que sea sólido y su grosor*/
+    background-color: aqua; /*Esto le da un color de fondo a la tabla*/
+    padding: 20px; /*Esto crea un espacio interno de un texto y el borde*/
+    text-align: center; /*Esto alinea el texto al centro de un cuadro*/
+}
+
+
+
+@media(max-width:768px){ /*Esto crea un diseño web para ajustar el ancho, resolución, etc.*/
+    .tarjetas{
+        flex-direction: column; /*Esto define la dirección en que se alinean los elementos dentro de un contenedor*/
+        align-items: center; /*Esto alinea verticalmente los elementos dentro de un contenedor*/
+    }
+
+    .card{
+        width: 90%; /*Esto define el ancho del área de un elemento*/
+        flex-direction: column; /*Esto define la dirección en que se alinean los elementos dentro de un contenedor*/
+        align-items: center; /*Esto alinea verticalmente los elementos dentro de un contenedor*/
+    }
+}
